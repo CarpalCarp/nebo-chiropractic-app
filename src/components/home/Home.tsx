@@ -157,7 +157,7 @@ const Home: Component = () => {
         <div class="container-fluid bg-white py-5">
           <div class="container-lg px-3 px-md-0">
             <div class="row featurette fade-in mx-0 mx-lg-5" use:addObserver={onIntersect} style={{ "--order": 2 }}>
-              <div class="col-md-7 order-2 order-md-1">
+              <div class="col-md-7 order-2 order-md-2">
                 <h2 class="featurette-heading fw-normal lh-1">
                   Driven by a Passion for Performance. <span class="text-body-secondary">Care informed by a lifetime of athletics.</span>
                 </h2>
@@ -165,7 +165,7 @@ const Home: Component = () => {
                   As a former collegiate soccer player and a long-time high school coach, Dr. Carroll understands the unique demands placed on the human body. As a Certified Sports Physician, he utilizes his firsthand knowledge of competitive athletics to provide specialized care that speeds up recovery and enhances performance for athletes of all levels.
                 </p>
               </div>
-              <div class="col-md-5 order-1 order-md-2 mb-4 mb-md-0">
+              <div class="col-md-5 order-1 order-md-1 mb-4 mb-md-0">
                 <img
                   src={officeRoom2}
                   class="featurette-image img-fluid mx-auto rounded shadow"

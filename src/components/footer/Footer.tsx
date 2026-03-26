@@ -38,22 +38,22 @@ const Footer: Component = () => {
               </div>
             </div>
 
-            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+            <div class="col-12 col-md-4 col-lg-3 mx-auto mt-3">
               <h6 class="text-uppercase mb-4 fw-bold text-primary">Contact</h6>
               <a href="mailto:mtnebochiro@gmail.com"
-                class="d-flex align-items-center text-decoration-none text-reset mb-3 animated-link-container">
+                class="d-flex align-items-center justify-content-center justify-content-md-start text-decoration-none text-reset mb-3 animated-link-container">
                 <FontAwesomeIcon scale={0.8} icon={faEnvelope} class="me-3 fs-4 align-middle" />
                 <span class="animated-link">mtnebochiro@gmail.com</span>
               </a>
 
               <a href="tel:+18014658177"
-                class="d-flex align-items-center text-decoration-none text-reset mb-3 animated-link-container">
+                class="d-flex align-items-center justify-content-center justify-content-md-start text-decoration-none text-reset mb-3 animated-link-container">
                 <FontAwesomeIcon scale={0.8} icon={faPhone} class="me-3 fs-4 align-middle" />
                 <span class="animated-link">+1 801-465-8177</span>
               </a>
 
               <a href="tel:+18014658266"
-                class="d-flex align-items-center text-decoration-none text-reset mb-3 animated-link-container">
+                class="d-flex align-items-center justify-content-center justify-content-md-start text-decoration-none text-reset mb-3 animated-link-container">
                 <FontAwesomeIcon scale={0.8} icon={faFax} class="me-3 fs-4 align-middle" />
                 <span class="animated-link">+1 801-465-8266</span>
               </a >
@@ -83,7 +83,7 @@ const Footer: Component = () => {
             </div>
             <div class="col-md-7 col-lg-8">
               <p class="text-center text-md-end">© 2026 Copyright:
-                <strong> Nebo Chiropractic</strong>
+                <strong>Nebo Chiropractic</strong>
               </p>
             </div>
           </div>

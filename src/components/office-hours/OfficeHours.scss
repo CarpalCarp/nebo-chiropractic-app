@@ -1,7 +1,8 @@
-.row {
-  margin: 1em 3em 1em 3em;
+.time-col {
+  min-width: 100px;
+  width: 35%;
+}
 
-  table {
-    width: 25em;
-  }
+.day-col {
+  width: 30%;
 }

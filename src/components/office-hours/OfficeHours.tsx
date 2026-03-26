@@ -8,67 +8,67 @@ const OfficeHours: Component = () => {
   return (
     <>
       <Navigation></Navigation>
-      <div class="row justify-content-md-center">
-        <div class="col-md-4">
-          <h5>Payson Office Hours</h5>
+      <div class="row bg-white justify-content-center gx-0 gx-md-4">
+        <div class="col-12 col-md-5 col-lg-4 mb-4">
+          <h5 class="text-center">Payson Office Hours</h5>
           <table class="table table-striped">
             <tbody>
               <tr>
-                <td>Monday</td>
-                <td>8am - 1pm</td>
-                <td>3pm - 6pm</td>
+                <td class="day-col">Monday</td>
+                <td class="text-center time-col">8am - 1pm</td>
+                <td class="text-center time-col">3pm - 6pm</td>
               </tr>
               <tr>
-                <td>Tuesday</td>
-                <td></td>
-                <td></td>
+                <td class="day-col">Tuesday</td>
+                <td class="text-center time-col">-</td>
+                <td class="text-center time-col">-</td>
               </tr>
               <tr>
-                <td>Wednesday</td>
-                <td>8am - 1pm</td>
-                <td>3pm - 6pm</td>
+                <td class="day-col">Wednesday</td>
+                <td class="text-center time-col">8am - 1pm</td>
+                <td class="text-center time-col">3pm - 6pm</td>
               </tr>
               <tr>
-                <td>Thursday</td>
-                <td>8am - 1pm</td>
-                <td>3pm - 6pm</td>
+                <td class="day-col">Thursday</td>
+                <td class="text-center time-col">8am - 1pm</td>
+                <td class="text-center time-col">3pm - 6pm</td>
               </tr>
               <tr>
-                <td>Friday</td>
-                <td>8am - 12pm</td>
-                <td></td>
+                <td class="day-col">Friday</td>
+                <td class="text-center time-col">8am - 12pm</td>
+                <td class="text-center time-col">-</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <div class="col-md-4">
-          <h5>Price Office Hours</h5>
+        <div class="col-12 col-md-5 col-lg-4 mb-4">
+          <h5 class="text-center">Price Office Hours</h5>
           <table class="table table-striped">
             <tbody>
               <tr>
-                <td>Monday</td>
-                <td></td>
-                <td></td>
+                <td class="day-col">Monday</td>
+                <td class="text-center time-col">-</td>
+                <td class="text-center time-col">-</td>
               </tr>
               <tr>
-                <td>Tuesday</td>
-                <td>8am - 2pm</td>
-                <td></td>
+                <td class="day-col">Tuesday</td>
+                <td class="text-center time-col">8am - 2pm</td>
+                <td class="text-center time-col">-</td>
               </tr>
               <tr>
-                <td>Wednesday</td>
-                <td></td>
-                <td></td>
+                <td class="day-col">Wednesday</td>
+                <td class="text-center time-col">-</td>
+                <td class="text-center time-col">-</td>
               </tr>
               <tr>
-                <td>Thursday</td>
-                <td></td>
-                <td></td>
+                <td class="day-col">Thursday</td>
+                <td class="text-center time-col">-</td>
+                <td class="text-center time-col">-</td>
               </tr>
               <tr>
-                <td>Friday</td>
-                <td></td>
-                <td></td>
+                <td class="day-col">Friday</td>
+                <td class="text-center time-col">-</td>
+                <td class="text-center time-col">-</td>
               </tr>
             </tbody>
           </table>
