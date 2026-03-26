@@ -1,0 +1,26 @@
+.about-container {
+  max-width: 800px; // Keeps line length comfortable for reading
+  margin: 0 auto;
+
+  .intro-greeting {
+    font-family: 'serif'; // Optional: A nice serif font makes it feel more personal
+    color: var(--chiro-text-dark);
+    font-weight: 700;
+  }
+
+  .bio-text {
+    line-height: 1.8;
+    color: #444;
+    text-align: justify; // Optional: Gives it a professional journal look
+
+    p {
+      margin-bottom: 1.5rem;
+    }
+  }
+
+  .signature {
+    font-family: 'cursive', sans-serif;
+    font-size: 1.5rem;
+    color: var(--chiro-text-dark);
+  }
+}

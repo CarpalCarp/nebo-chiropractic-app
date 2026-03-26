@@ -1,0 +1,122 @@
+.featurette-heading {
+  color: var(--chiro-text-dark);
+}
+
+/* Adds a nice "card" look to your top circles */
+.marketing .col-lg-3 {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  margin: 10px;
+  /* Adjusting column width to account for margin */
+  flex: 0 0 calc(25% - 20px);
+}
+
+.carousel {
+  margin-bottom: 4rem;
+}
+
+.carousel-caption {
+
+  h1,
+  p {
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+  }
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px); // or 60px for more dramatic slide
+  transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+  transition-delay: calc(var(--order, 0) * 0.1s); // staggers based on your --order
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.carousel-image {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+}
+
+#carouselImage1 {
+  background-image: url('../../assets/office_lobby_1.jpg');
+}
+
+#carouselImage2 {
+  background-image: url('../../assets/office_lobby_2.jpg');
+}
+
+#carouselImage3 {
+  background-image: url('../../assets/office_lobby_3.jpg');
+}
+
+/* Treatments Section Styles */
+.treatment-pill {
+  background-color: var(--chiro-bg-light);
+  color: var(--chiro-text-dark);
+  border: 1px solid var(--bs-primary-border-subtle);
+  display: inline-block;
+  padding: 1rem 1.75rem;
+  font-size: 1.15rem;
+  font-weight: 500;
+  border-radius: 50rem;
+  cursor: default;
+  box-shadow: var(--bs-box-shadow-sm);
+
+  // Animation logic
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.5s ease-out,
+    transform 0.5s ease-out,
+    background-color 0.2s,
+    box-shadow 0.2s;
+
+  // Staggered delay based on the index (--order)
+  transition-delay: calc(var(--order) * 0.1s);
+
+  // When the parent gets the 'visible' class from the observer
+  .visible & {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  &:hover {
+    transform: scale(1.05) !important; // !important to override the translateY(0)
+    background-color: white;
+    box-shadow: var(--bs-box-shadow);
+    border-color: var(--chiro-accent);
+  }
+
+  @media (max-width: 768px) {
+    // Tighten padding more for small screens
+    padding: 0.5rem 1rem;
+    // Scale font down slightly more
+    font-size: 0.9rem;
+    // Ensure the text doesn't wrap awkwardly inside a pill
+    white-space: nowrap;
+  }
+}
+
+// Adjust the parent container's gap for mobile
+.pill-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem; // Desktop gap
+
+  @media (max-width: 768px) {
+    gap: 0.5rem; // Tightens the "cloud" of pills on mobile
+  }
+}
+
+.mission-text {
+  line-height: 1.5;
+  font-style: italic;
+  color: var(--bs-dark);
+}

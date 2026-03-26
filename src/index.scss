@@ -1,0 +1,97 @@
+:root {
+  /* Soft Slate Blue - Professional & Calming */
+  --chiro-bg-light: #f4f7f9;
+  /* Deep Navy - For Headings */
+  --chiro-text-dark: #2c3e50;
+  /* Muted Teal - For Buttons/Accents */
+  --chiro-accent: #5dade2;
+}
+
+body {
+  font-family: Roboto, sans-serif;
+  font-variant-numeric: tabular-nums lining-nums;
+  margin: 0;
+  background-color: var(--chiro-bg-light);
+  color: #4a4a4a;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+// Optional stagger using --order (your existing variable)
+.fade-in {
+  transition-delay: calc(var(--order, 0) * 0.15s);
+}
+
+/* Animated underline for links */
+.animated-link-container {
+  position: relative;
+  display: inline-block;
+}
+
+.animated-link {
+  position: relative;
+  text-decoration: none;
+  color: #000;
+  padding-bottom: 5px;
+}
+
+.animated-link::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  display: block;
+  margin: auto;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #000;
+  transition: width 0.3s ease-out !important;
+  pointer-events: none;
+}
+
+.animated-link:hover::after {
+  width: 100% !important;
+}
+
+/* Ensure the active underline is also hidden when collapsed */
+.navbar-collapse:not(.show) .animated-link::after {
+  opacity: 0;
+  transition: opacity 0.1s;
+}
+
+/* End of animated underline styles */
+
+/* Navbar container adjustments */
+@media (max-width: 767.98px) {
+
+  /* Target the navbar-collapse specifically to avoid affecting other collapses */
+  .navbar-collapse.collapse {
+    display: block !important;
+    /* Overrides Bootstrap's 'none' to allow animation */
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.45s ease;
+    /* Bootstrap's default timing */
+
+    &:not(.show) {
+      visibility: hidden;
+    }
+
+    &.show {
+      max-height: 500px;
+      visibility: visible;
+    }
+  }
+}
+
+/* End of navbar adjustments */
