@@ -92,8 +92,8 @@ const Home: Component = () => {
 
         <div class="container-fluid bg-white py-5">
           <div class="container">
-            <div class="row justify-content-lg-center text-center fade-in" use:addObserver={onIntersect} style="--order: 0">
-              <div class="col-lg-3"> <img
+            <div class="row justify-content-center text-center fade-in gx-3 m-0 m-lg-4" use:addObserver={onIntersect} style={{ "--order": 0 }}>
+              <div class="col-11 col-lg-3 mx-auto"> <img
                 src={placeholderImg1}
                 class="rounded-circle"
                 height="140"
@@ -104,7 +104,7 @@ const Home: Component = () => {
                 <p>Certified sports physician with over 23 years of clinical experience. He has served for three years on the Executive Board of the Utah Chiropractic Physicians Association.</p>
               </div>
 
-              <div class="col-lg-3"> <img
+              <div class="col-11 col-lg-3 mx-auto"> <img
                 src={placeholderImg2}
                 class="rounded-circle"
                 height="140"
@@ -116,12 +116,13 @@ const Home: Component = () => {
                 </p>
               </div>
 
-              <div class="col-lg-3"> <img
+              <div class="col-11 col-lg-3 mx-auto"> <img
                 src={placeholderImg3}
                 class="rounded-circle"
                 height="140"
                 width="140"
                 alt="Nebo Chiropractic Office"
+                style={{ "object-fit": "cover" }}
               />
                 <h2 class="fw-normal">Your First Visit</h2>
                 <p>We’ve been proudly serving our neighbors for years, in Payson and Price, Utah, treating every patient like a member of our own family.</p>
@@ -131,17 +132,17 @@ const Home: Component = () => {
         </div>
 
         <div class="container-fluid py-5" style={{ "background-color": "var(--chiro-bg-light)" }}>
-          <div class="container">
-            <div class="row featurette fade-in" use:addObserver={onIntersect} style={{ "--order": 1 }}>
-              <div class="col-md-7">
+          <div class="container-lg px-3 px-md-0">
+            <div class="row featurette fade-in mx-0 mx-lg-5" use:addObserver={onIntersect} style={{ "--order": 1 }}>
+              <div class="col-md-7 order-2 order-md-1">
                 <h2 class="featurette-heading fw-normal lh-1">
-                  Advanced Care for Every Body. <span class="text-body-secondary">From modern injections to manual adjustments.</span>
+                  Advanced Care. <span class="text-body-secondary">From modern injections to manual adjustments.</span>
                 </h2>
                 <p class="lead">
                   Dr. Carroll combines 23 years of clinical expertise with advanced therapies like homeopathic trigger point and ozone injections. Whether you are recovering from an auto accident or managing chronic pain, our approach is designed to help you avoid surgery and medication.
                 </p>
               </div>
-              <div class="col-md-5"> <img
+              <div class="col-md-5 order-1 order-md-2 mb-4 mb-md-0"> <img
                 src={officeRoom1}
                 class="featurette-image img-fluid mx-auto rounded shadow"
                 alt="Chiropractic adjustment session"
@@ -154,9 +155,9 @@ const Home: Component = () => {
         </div>
 
         <div class="container-fluid bg-white py-5">
-          <div class="container">
-            <div class="row featurette fade-in" use:addObserver={onIntersect} style="--order: 2">
-              <div class="col-md-7 order-md-2">
+          <div class="container-lg px-3 px-md-0">
+            <div class="row featurette fade-in mx-0 mx-lg-5" use:addObserver={onIntersect} style={{ "--order": 2 }}>
+              <div class="col-md-7 order-2 order-md-1">
                 <h2 class="featurette-heading fw-normal lh-1">
                   Driven by a Passion for Performance. <span class="text-body-secondary">Care informed by a lifetime of athletics.</span>
                 </h2>
@@ -164,7 +165,7 @@ const Home: Component = () => {
                   As a former collegiate soccer player and a long-time high school coach, Dr. Carroll understands the unique demands placed on the human body. As a Certified Sports Physician, he utilizes his firsthand knowledge of competitive athletics to provide specialized care that speeds up recovery and enhances performance for athletes of all levels.
                 </p>
               </div>
-              <div class="col-md-5 order-md-1">
+              <div class="col-md-5 order-1 order-md-2 mb-4 mb-md-0">
                 <img
                   src={officeRoom2}
                   class="featurette-image img-fluid mx-auto rounded shadow"
@@ -178,15 +179,15 @@ const Home: Component = () => {
         </div>
 
         <div class="container-fluid py-5" style={{ "background-color": "var(--chiro-bg-light)" }}>
-          <div class="container">
-            <div class="row featurette fade-in" use:addObserver={onIntersect} style={{ "--order": 3 }}>
-              <div class="col-md-7">
+          <div class="container-lg px-3 px-md-0">
+            <div class="row featurette fade-in mx-0 mx-lg-5" use:addObserver={onIntersect} style={{ "--order": 3 }}>
+              <div class="col-md-7 order-2 order-md-1">
                 <h2 class="featurette-heading fw-normal lh-1">
                   Wellness That Starts Day One. <span class="text-body-secondary">A family-centered, drug-free approach to health.</span>
                 </h2>
                 <p class="lead">We believe chiropractic care is a vital tool for maintaining overall health and supporting the immune system at any age. Our mission is to provide natural, effective recovery plans that empower our neighbors in Utah to lead healthier, more fulfilling lives.</p>
               </div>
-              <div class="col-md-5 fade-in" use:addObserver={onIntersect} style="--order: 6">
+              <div class="col-md-5 order-1 order-md-2 mb-4 mb-md-0" use:addObserver={onIntersect} style="--order: 6">
                 <img
                   src={officeRoom3}
                   class="featurette-image img-fluid mx-auto rounded shadow"
@@ -201,11 +202,10 @@ const Home: Component = () => {
         </div>
 
         <div class="container-fluid bg-white py-5">
-          {/* The observer triggers the 'visible' class on this container */}
           <div
-            class="container text-center fade-in"
+            class="container-lg px-3 px-md-0 text-center fade-in mx-0 mx-lg-5"
             use:addObserver={onIntersect}
-            style="--order: 0"
+            style={{ "--order": 0 }}
           >
             <h2 class="fw-bold mb-5" style={{ color: "var(--chiro-text-dark)" }}>
               Treatments & Specializations
@@ -224,13 +224,11 @@ const Home: Component = () => {
               </For>
             </div>
 
-            {/* Mission Statement */}
             <div
-              class="row justify-content-center mt-5 pt-5 border-top fade-in"
+              class="row justify-content-center mt-5 pt-5 border-top fade-in mx-0 mx-lg-5"
               use:addObserver={onIntersect}
-              style="--order: 2"
-            >
-              <div class="col-lg-9 text-center">
+              style={{ "--order": 2 }}>
+              <div class="col-12 col-lg-9 text-center px-3">
                 <h3 class="h3 text-uppercase fw-bold text-secondary mb-3" style={{ "letter-spacing": "2px" }}>
                   Our Mission
                 </h3>

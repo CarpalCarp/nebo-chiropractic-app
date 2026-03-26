@@ -2,15 +2,25 @@
   color: var(--chiro-text-dark);
 }
 
-/* Adds a nice "card" look to your top circles */
+/* Mobile Styles (Default) */
 .marketing .col-lg-3 {
   background: white;
-  padding: 2rem;
+  padding: 1.5rem;
+  /* Slightly smaller padding for mobile */
   border-radius: 15px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-  margin: 10px;
-  /* Adjusting column width to account for margin */
-  flex: 0 0 calc(25% - 20px);
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+/* Desktop Styles (Large screens) */
+@media (min-width: 992px) {
+  .marketing .col-lg-3 {
+    padding: 2rem;
+    margin: 10px;
+    flex: 0 0 calc(25% - 20px);
+    max-width: calc(25% - 20px);
+  }
 }
 
 .carousel {
@@ -37,10 +47,22 @@
   transform: translateY(0);
 }
 
+/* Mobile height */
 .carousel-image {
   height: 400px;
   background-size: cover;
   background-position: center;
+}
+
+/* Desktop height (Screens wider than 992px) */
+@media (min-width: 992px) {
+  .carousel-image {
+    height: 500px;
+  }
+
+  #myCarousel {
+    height: 500px;
+  }
 }
 
 #carouselImage1 {

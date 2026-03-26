@@ -83,9 +83,7 @@ const Footer: Component = () => {
             </div>
             <div class="col-md-7 col-lg-8">
               <p class="text-center text-md-end">© 2026 Copyright:
-                <a href="#" class="footer-link">
-                  <strong>Nebo Chiropractic</strong>
-                </a>
+                <strong> Nebo Chiropractic</strong>
               </p>
             </div>
           </div>

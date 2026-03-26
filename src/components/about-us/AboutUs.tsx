@@ -17,7 +17,7 @@ const AboutUs: Component = () => {
             <h1 class="display-4 fw-bold mb-4 intro-greeting">A Message from Dr. Carroll</h1>
 
             {/* Bio Body */}
-            <div class="bio-text text-start fs-5">
+            <div class="bio-text text-center fs-5">
               <p class="lead fw-medium mb-4 text-center">
                 "It is our privilege to welcome you to our office, and we look forward to providing you with exceptional care."
               </p>
