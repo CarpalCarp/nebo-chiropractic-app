@@ -66,15 +66,27 @@
 }
 
 #carouselImage1 {
-  background-image: url('../../assets/office_lobby_1.jpg');
+  background-image: url('../../assets/office_lobby_1.webp');
+
+  @media (min-width: 992px) {
+    background-image: url('../../assets/office_lobby_1.jpg');
+  }
 }
 
 #carouselImage2 {
-  background-image: url('../../assets/office_lobby_2.jpg');
+  background-image: url('../../assets/office_lobby_2.webp');
+
+  @media (min-width: 992px) {
+    background-image: url('../../assets/office_lobby_2.jpg');
+  }
 }
 
 #carouselImage3 {
-  background-image: url('../../assets/office_lobby_3.jpg');
+  background-image: url('../../assets/office_lobby_3.webp');
+
+  @media (min-width: 992px) {
+    background-image: url('../../assets/office_lobby_3.jpg');
+  }
 }
 
 /* Treatments Section Styles */

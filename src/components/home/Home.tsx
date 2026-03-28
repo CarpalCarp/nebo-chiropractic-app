@@ -5,12 +5,12 @@ import Footer from '../footer/Footer';
 import { Carousel, CarouselItem } from 'solid-bootstrap';
 import './Home.scss';
 
-import placeholderImg1 from '../../assets/milton-carroll.webp';
-import placeholderImg2 from '../../assets/placeholder-2.jpg';
-import placeholderImg3 from '../../assets/placeholder-3.jpg';
-import officeRoom1 from '../../assets/office-room-1.jpg';
-import officeRoom2 from '../../assets/office-room-2.jpg';
-import officeRoom3 from '../../assets/office-room-3.jpg';
+import placeholderImg1 from '../../assets/milton_carroll.webp';
+import placeholderImg2 from '../../assets/placeholder_2.jpg';
+import placeholderImg3 from '../../assets/placeholder_3.jpg';
+import officeRoom1 from '../../assets/office_room_1.webp';
+import officeRoom2 from '../../assets/office_room_2.webp';
+import officeRoom3 from '../../assets/office_room_3.webp';
 import { onIntersect, addObserver } from '../../utils/observer';
 
 const Home: Component = () => {
